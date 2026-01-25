@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/bellaeldredge/Documents/GitHubTest1/HelloWorldDotNet/HelloWorldDotNet.csproj",
+      "projectUniqueName": "/Users/bellaeldredge/Documents/GitHubTest1/NetProject/HelloWorldDotNet/HelloWorldDotNet.csproj",
       "projectName": "HelloWorldDotNet",
-      "projectPath": "/Users/bellaeldredge/Documents/GitHubTest1/HelloWorldDotNet/HelloWorldDotNet.csproj",
+      "projectPath": "/Users/bellaeldredge/Documents/GitHubTest1/NetProject/HelloWorldDotNet/HelloWorldDotNet.csproj",
       "packagesPath": "/Users/bellaeldredge/.nuget/packages/",
-      "outputPath": "/Users/bellaeldredge/Documents/GitHubTest1/HelloWorldDotNet/obj/",
+      "outputPath": "/Users/bellaeldredge/Documents/GitHubTest1/NetProject/HelloWorldDotNet/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/bellaeldredge/.nuget/NuGet/NuGet.Config"
